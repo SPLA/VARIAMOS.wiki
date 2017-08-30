@@ -42,4 +42,11 @@ Configure eclipse to add automatically the author each time a new class is creat
 -From Eclipse marketplace** 
 Install the _Minimalist Gradle Editor_ from the Eclipse Marketplace.   
 This plugin helps us to see Gradle files with colors and spaces for easy edition.
-# Projects
+
+**Activate autoformat for code**
+Open the Preferences (Window menu).  
+Search for: Save actions and activate the following options:  
+* Perform the selected actions on save
+* Format source code (all lines)
+* Organize imports
+* Additional actions
