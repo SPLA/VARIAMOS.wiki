@@ -3,8 +3,11 @@
 * There SHOULD be no circular dependencies between objects or modules
 
 # Documentation
+_Hint:_ Use the shortcut Alt + shift+ j to generate a comment in the javadoc format of the method or class.
+
+**Class documentation**
 Every class and method should be preceded with a descriptive comment using the "JavaDoc" notational convention. 
-In the class, the comment should describe its purpose, and name the author.
+In the class, the comment should describe its purpose, and name the author.  
 
  ```java
 /**
@@ -14,3 +17,7 @@ In the class, the comment should describe its purpose, and name the author.
  *
  */
 public class FunctionalException extends Exception {} ```
+
+**Method documentation**
+Comment should describe the method's purpose, comment all arguments, the return value, and any exceptions using JavaDoc keywords. Inside shared classes also include your name as author.
+
