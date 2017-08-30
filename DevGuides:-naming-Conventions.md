@@ -6,7 +6,8 @@
 * Do not use hyphens or underscores to separate multi-word identifiers.
 
 ### **Constants**
-To name constants use uppercase for each word and separate each pair of words with an underscore. _This is only applicable in constant naming._ Define constants as static and final.  
+To name constants use uppercase for each word and separate each pair of words with an underscore. _This is only applicable in constant naming._  
+Define constants as static and final.  
    ```java static final String GENERIC_CONSTRAINTS_SYMBOLS  ```
 
 ### **Variables**
