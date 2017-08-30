@@ -8,7 +8,7 @@ _Hint:_ Use the shortcut Alt + shift+ j to generate a comment in the javadoc for
 **Class documentation**
 Every class and method should be preceded with a descriptive comment using the "JavaDoc" notational convention. 
 In the class, the comment should describe its purpose, and name the author.  
-
+```java public void parseDomain(String str, int precision)  ```
 ```java
 /**
  * Represents a logical exception from business logic functionalities
@@ -31,4 +31,4 @@ Comment should describe the method's purpose, comment all arguments, the return 
 	public static String multiLine(String str, int lineLenght) { }```
 
  ```java
-
+    
