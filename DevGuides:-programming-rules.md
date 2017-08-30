@@ -6,10 +6,10 @@
 Every class and method should be preceded with a descriptive comment using the "JavaDoc" notational convention. 
 In the class, the comment should describe its purpose, and name the author.
 
-´´´Java/**
+ ```java/**
  * Represents a logical exception from business logic functionalities
  * 
  * @author Luisa Rincon - lufe089@gmail.com
  *
  */
-public class FunctionalException extends Exception {}´´´
+public class FunctionalException extends Exception {} ```
