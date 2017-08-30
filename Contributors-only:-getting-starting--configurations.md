@@ -50,3 +50,28 @@ Search for: Save actions and activate the following options:
 * Format source code (all lines)
 * Organize imports
 * Additional actions
+
+# *Get source code*
+Create an account on GitHub http://github.com
+Access the VariaMos fork: https://github.com/SPLA/VARIAMOS and create a fork on your own account  
+Copy the HTTPS clone URL from your new fork  
+You can learn to use Git at http://git-scm.com/book/en/v2  
+Then you can also learn to use Github at https://guides.github.com/  
+
+## Define upstream remote repository:
+An upstream remote repository is required to obtain updates from the source code.
+Open the view Git Repositories  
+Right click on Remotes, Create Remotes...  
+Define the name (upstream), configure fetch  
+Paste the URI https://github.com/SPLA/VARIAMOS.git  
+Change the mapping to development (click Advanced... delete the existing mapping and create a development mapping)  
+To create the development mapping in the Fetch Ref Specifications, select ref/head/development in the Source ref field and refs/remotes/upstream/development in Destination ref field. Then click Add Spec and remove the other.  
+
+## Update from upstream remote repository
+Right click on the project, Team, Remote, Fetch from..  
+Select the upstream remote repository
+If the development sources are set (if not follow the last step in the previous section), click finish.  
+Right click on the project, Team, Merge (Or Rebase)  
+Resolve conflict with you local code if any (edit the conflicting files).  
+Change to Team Synchronizing view  
+Select for the elements Mark as Merged (after the conflicts are resolved).  
