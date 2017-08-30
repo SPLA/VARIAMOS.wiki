@@ -20,13 +20,23 @@ The JDK is a development environment for building applications, applets, and com
 ***
 
 **Eclipse IDE for Java Developers**
-Recomended version: _ECLIPSE Oxygen_. This version includes a Git client and Gradle integration. Both tools are used through the project
+Recomended version: _ECLIPSE Oxygen_. This version includes a Git client and Gradle integration. Both tools are used through the project  
 Download url: <https://eclipse.org/downloads//>
 
+**GIT**
+Git is a free and open source distributed version control system.
+Download url: <https://git-scm.com/downloads//>
+**Note: For Windows users, be sure you include the gitbash into your installation and **
+***
 
-Eclipse Luna for Java Developers https://eclipse.org/downloads/?tab=developer
+# **System configuration**
+Configure the following system variables:
+_CLASSPATH_=.;C:\Program Files\swipl\lib\jpl.jar;C:\Program Files\swipl\lib\  
+_Path_=C:\Program Files\swipl\lib\jpl.jar;C:\Program Files\swipl\bin;%Path%  
+Restart Windows
 
-Tested also with Version 7.4.0.RC1
+
+
 # IDE Configuration
 
 # Projects
