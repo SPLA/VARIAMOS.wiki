@@ -40,6 +40,6 @@ Configure eclipse to add automatically the author each time a new class is creat
 
 Eclipse configuration
 -From Eclipse marketplace 
-Gradle pluging>  install the _Minimalist Gradle Editor_ from the Eclipse Marketplace
+Gradle pluging>  install the _Minimalist Gradle Editor_ from the Eclipse Marketplace  
 This plugin helps us to see Gradle files with colors and spaces for easy edition.
 # Projects
