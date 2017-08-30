@@ -1,0 +1,17 @@
+* Capitalize all letters in acronyms.
+   int iPDANumber; //instead of iPdaNumber
+* Capitalize the first letter of each word that appears in a class or interface name.
+   public class HlclProgram
+* Use nouns when naming classes
+* Use nouns or adjectives when naming interfaces.
+* For method names use lowercase for the first word and capitalize only the first letter of each of the remaining words. * * Use verbs as names for methods.  
+     public void parseDomain(String str, int precision) 
+* For variable names use lowercase for the first word and capitalize only the first letter of each of the remaining words. * Use nouns as names for variables.  
+    protected float lowerValue
+To name constants use uppercase for each word and separate each pair of words with an underscore. _This is only applicable in constant naming._ Define constants as static and final.  
+    static final String GENERIC_CONSTRAINTS_SYMBOLS
+* Use descriptive names for all variables, function names, constants, and other identifiers. 
+* Use single letter identifiers only for the counter in loops.
+* Variable names start with lower case.
+* Multi-word identifiers are internally capitalized.
+* Do not use hyphens or underscores to separate multi-word identifiers.
