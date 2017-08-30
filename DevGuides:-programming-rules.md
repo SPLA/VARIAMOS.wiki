@@ -1,3 +1,15 @@
 * All dependencies MUST be requested by the most generic type that is required by the client object. Ex: List instead of ArrayList
 * All non-public properties and methods SHOULD be private.
 * There SHOULD be no circular dependencies between objects or modules
+
+# Documentation
+Every class and method should be preceded with a descriptive comment using the "JavaDoc" notational convention. 
+In the class, the comment should describe its purpose, and name the author.
+
+´´´Java/**
+ * Represents a logical exception from business logic functionalities
+ * 
+ * @author Luisa Rincon - lufe089@gmail.com
+ *
+ */
+public class FunctionalException extends Exception {}´´´
