@@ -21,7 +21,7 @@ public class FunctionalException extends Exception {} ```
 **Method documentation**
 Comment should describe the method's purpose, comment all arguments, the return value, and any exceptions using JavaDoc keywords. Inside shared classes also include your name as author.
 
-```java
+ ```java
 /**
 	 * This methods splits text into different lines for easy of viewing
 	 * @param str to format
