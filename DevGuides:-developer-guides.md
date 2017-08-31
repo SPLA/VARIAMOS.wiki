@@ -117,7 +117,7 @@ Creates good commits makes working with Git and collaborating with others a lot 
 * if some of the changes modify the same file, try to use git add --patch to partially stage files
 
 
-# Commit message guidelines <a name='commitMessage'></a>
+## Commit message guidelines <a name='commitMessage'></a>
 We follow Angular's message guidelines for formatting commit messages. Those rules are described here [Angular commit messages guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#rules)
 
 ### Commit Message Format
