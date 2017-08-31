@@ -1,6 +1,6 @@
 # Index
 * [Naming and conventions](#naming) 
-* [Source file Structure](#srcStructure)
+* [Source file structure](#srcStructure)
 * [Coding general rules](#generalRules) 
 * [Documentation](#documentation)  
 * [Commit guidelines](#commitGuidelines)  
