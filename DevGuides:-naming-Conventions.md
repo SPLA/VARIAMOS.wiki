@@ -7,8 +7,8 @@
 
 ### **Constants**
 To name constants use uppercase for each word and separate each pair of words with an underscore. 
-Define constants as static and final because "constants have contents which are deeply immutable and whose methods have no detectable side effects. This includes primitives, Strings, immutable types, and immutable collections of immutable types. If any of the instance's observable state can change, it is not a constant" [1]
-   ```java static final String GENERIC_CONSTRAINTS_SYMBOLS  ```
+Define constants as static and final because "constants have contents which are deeply immutable and whose methods have no detectable side effects. This includes primitives, Strings, immutable types, and immutable collections of immutable types. If any of the instance's observable state can change, it is not a constant" [1].  
+Example:   ```java static final String GENERIC_CONSTRAINTS_SYMBOLS  ```
 
 ### **Variables**
 * Capitalize all letters in acronyms.  
