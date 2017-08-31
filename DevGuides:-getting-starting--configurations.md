@@ -50,7 +50,7 @@ Search for: Save actions and activate the following options:
 * Organize imports
 * Additional actions
 
-# *Get source code*
+# *Getting the Sources*
 Create an account on GitHub http://github.com
 Access the VariaMos fork: https://github.com/SPLA/VARIAMOS and create a fork on your own account  
 Copy the HTTPS clone URL from your new fork  
