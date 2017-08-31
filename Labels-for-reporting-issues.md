@@ -36,3 +36,8 @@ name of the module affected
 * IO
 * reasoner
 * all: useful for issues that are done across all packages
+
+## VariaMos source code knowledge (purple tags)
+beginer: require minimal context and are well-suited for new contributors. 
+intermedium:
+advance: require high comprehension of VariaMos architecture and source code.
