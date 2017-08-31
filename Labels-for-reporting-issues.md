@@ -39,5 +39,5 @@ name of the module affected
 
 ## VariaMos source code knowledge (purple tags)
 * beginer: require minimal context and are well-suited for new contributors. 
-* intermedium:
+* intermediate:
 * advance: require high comprehension of VariaMos architecture and source code.
