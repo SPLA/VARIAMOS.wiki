@@ -128,19 +128,13 @@ The following example is adapted from: [Commit template](https://github.com/Code
 
 ```
 # <header>
-# <type>(<Project Prefix><ticket #>):
-#  If applied, this commit will...
-#  Use succinct description of the change:
+# <type>(<Project Prefix><ticket #>): use succinct description of the change:
 #
+# <body>
+# Explain why this change needed to be made
 # *use the imperative, present tense: "change" not "changed" nor "changes"
 # *don't capitalize first letter
 # *no dot (.) at the end
-#
-# <body>
-#
-# This will handle all the validation for login, including checking for valid username
-# and password per the specication (see Section 3.2).  A REST call will be made and it
-# will return whether the authentication passed or failed.
 #
 # <footer>
 # Place to reference GitHub issues that this commit **Closes**. [closing reference to an issue](https://help.github.com/articles/closing-issues-via-commit-messages/) if any.
