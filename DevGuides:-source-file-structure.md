@@ -1,7 +1,6 @@
 **Java source code order**  
 Each class should respect the following logical order. 
-In addition, other basic methods should respect the following sequence: 
-1. Instance variables
+1. Instance variables declaration
 2. Constructors
 3. Own methods: following some logical order such as importance, use, reference between methods
 4. Getters and Setters
