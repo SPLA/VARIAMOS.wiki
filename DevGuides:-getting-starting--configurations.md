@@ -1,4 +1,5 @@
 # Index
+This document describes how to set up your development environment to build, contribute and test VariaMos
  - [Required instalation](#requiredInstalation)
  - [System configuration](#sysconf)
  - [IDE configuration](#IDEconf)
