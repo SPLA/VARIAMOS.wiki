@@ -1,4 +1,4 @@
-#Index
+# Index
  - [Required instalation](#requiredInstalation)
  - [System configuration](#sysconf)
  - [Issues and Bugs](#issue)
@@ -37,7 +37,7 @@ Download url: <https://git-scm.com/downloads//>
 **Note: Only for Windows users, be sure you also install the Gitbash during your installation**
 
 
-# System configuration
+# System configuration <a name='sysconf'>
 Configure the following system variables:  
 _CLASSPATH_=.;C:\Program Files\swipl\lib\jpl.jar;C:\Program Files\swipl\lib\    
 _Path_=C:\Program Files\swipl\lib\jpl.jar;C:\Program Files\swipl\bin;%Path%  
