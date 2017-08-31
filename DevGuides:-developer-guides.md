@@ -1,10 +1,10 @@
 # Index
 * [Naming and conventions](#naming) 
-* [Source File Structure](#srcStructure)
+* [Source file Structure](#srcStructure)
 * [Coding general rules](#generalRules) 
 * [Documentation](#documentation)  
 * [Commit guidelines](#commitGuidelines)  
-* [Commit messages guideliness](#commitmessage)  
+* [Commit messages guidelines](#commitMessage)  
 
 ***
 # Naming and conventions <a name='naming'></a>
@@ -110,14 +110,14 @@ Comments should describe the method's purpose. Comment all arguments, the return
 	 */
          public static String multiLine(String str, int lineLenght) { }
 
-# Commit guidelines <a name='commitguidelines'>
+# Commit guidelines <a name='commitGuidelines'>
 Please read and follow the Commit Guidelines section of Pro Git.  Key points are summarized below:
 Creates good commits makes working with Git and collaborating with others a lot easier. 
 * try to make each commit a logically separate changeset. 
 * if some of the changes modify the same file, try to use git add --patch to partially stage files
 
 
-# Commit message guidelines <a name='commitmessage'></a>
+# Commit message guidelines <a name='commitMessage'></a>
 We follow Angular's message guidelines for formatting commit messages. Those rules are described here [Angular commit messages guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#rules)
 
 ### Commit Message Format
