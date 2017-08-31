@@ -3,7 +3,7 @@
 * There SHOULD be no circular dependencies between objects or modules
 * All features or bug fixes must be tested (unit-tests).
 * All public and protected methods must be documented. 
-* We follow Java Style Guide. The most important guidelines were summarized here: [source code standards](https://github.com/SPLA/VARIAMOS/wiki/DevGuides:-naming-Conventions)
+* We follow the Java Style Guide. The most important guidelines were summarized here: [source code standards](https://github.com/SPLA/VARIAMOS/wiki/DevGuides:-naming-Conventions)
 
 ## Braces
 * Braces should be used with if, else, for, do and while statements, even when the body is empty or contains only a single statement.
@@ -52,5 +52,5 @@ Comments should describe the method's purpose. Comment all arguments, the return
 	 */
          public static String multiLine(String str, int lineLenght) { }
 
-
-    
+# Commit message guidelines
+We follow Angular's message guidelines for formatting commit messages. Those rules are described here [Angular commit messages guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#rules)
