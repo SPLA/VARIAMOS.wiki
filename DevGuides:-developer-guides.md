@@ -99,7 +99,7 @@ In the class, the comment should describe its purpose, and name the author.
      public class FunctionalException extends Exception {} 
 
 **Method documentation**
-Comments should describe the method's purpose. Comment all arguments, the return value, and any exceptions using JavaDoc keywords. If you're documenting shared classes such as utility classes, also include your name.
+Comments should describe the method's purpose. Comment all arguments, the return value, and any exceptions using JavaDoc keywords. If you're documenting shared classes such as utility classes, also include your name. If the description is defined with multiple paragraphs, start each of them with <p>.
 
         /**
 	 * This methods splits text into different lines for easy of viewing
