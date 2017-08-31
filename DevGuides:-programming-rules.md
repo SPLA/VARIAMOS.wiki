@@ -1,6 +1,26 @@
-* All dependencies MUST be requested by the most generic type that is required by the client object. Ex: List instead of ArrayList
+* All dependencies MUST be requested by the most generic type that is required by the client object. Ejm: List instead of ArrayList
 * All non-public properties and methods SHOULD be private.
 * There SHOULD be no circular dependencies between objects or modules
+
+## Braces
+* Braces should be used with if, else, for, do and while statements, even when the body is empty or contains only a single statement.
+
+*Braces will follow the Kernighan and Ritchie style ("Egyptian brackets") for nonempty blocks and block-like constructs:  
+
+      // Generate the assigns for not ignored variables
+      for (String id : config.getNotIgnored()) {
+	    // Create the atom
+	    if (config.stateOf(id) == (int) config.stateOf(id)) {
+	      	    org.jpl7.Integer i = new org.jpl7.Integer((int) config.stateOf(id));
+		    Compound assign = new Compound("=", new Term[] { vars.get(id), i });
+		    parts.add(assign);
+	     } else {
+		   org.jpl7.Float i = new org.jpl7.Float(config.stateOf(id));
+		   // Create the compound for the assign.
+		   Compound assign = new Compound("=", new Term[] { vars.get(id), i });
+		   parts.add(assign);
+	    }
+      }
 
 # Documentation
 _Hint:_ Use the shortcut Alt + shift+ j to generate a comment in the javadoc format of the method or class.
