@@ -1,4 +1,11 @@
-### **General rules**
+# Index
+* [Coding general rules](#generalRules)  
+* [Source File Structure](#srcStructure)  
+* [Documentation](#srcStructure)  
+
+***
+
+# **General rules** <a name='generalRules'></a>
 * Use descriptive names for all variables, function names, constants, and other identifiers. 
 * Use single letter identifiers only for the counter in loops.
 * Variable names start with lower case.
@@ -26,3 +33,19 @@ Example:   ```java static final String GENERIC_CONSTRAINTS_SYMBOLS  ```
     ```java public void parseDomain(String str, int precision)  ```
 
 [1] https://google.github.io/styleguide/javaguide.html#s3-source-file-structure
+
+# Source file structure <a name='srcStructure'></a>
+**Java source code order**  
+Each class should respect the following logical order. 
+1. Instance variables declaration
+2. Constructors
+3. Own methods: following some logical order such as importance, use, reference between methods
+4. Getters and Setters
+5. toString, equals and clone methods, if they apply
+
+**Variable declaration**  
+One variable per declaration
+Every variable declaration (field or local) declares only one variable: declarations such as ``` int a, b; ``` are not used.
+
+**Local variables**  
+Local variables should be declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration. Source code should not have unused local variables.
