@@ -6,8 +6,8 @@
 * Do not use hyphens or underscores to separate multi-word identifiers.
 
 ### **Constants**
-To name constants use uppercase for each word and separate each pair of words with an underscore. _This is only applicable in constant naming._  
-Define constants as static and final.  
+To name constants use uppercase for each word and separate each pair of words with an underscore. 
+Define constants as static and final because "constants have contents which are deeply immutable and whose methods have no detectable side effects. This includes primitives, Strings, immutable types, and immutable collections of immutable types. If any of the instance's observable state can change, it is not a constant" [1]
    ```java static final String GENERIC_CONSTRAINTS_SYMBOLS  ```
 
 ### **Variables**
@@ -24,3 +24,5 @@ Define constants as static and final.
 * For method names use lowercase for the first word and capitalize only the first letter of each of the remaining words.  
 * Use verbs as names for methods.  
     ```java public void parseDomain(String str, int precision)  ```
+
+[1] https://google.github.io/styleguide/javaguide.html#s3-source-file-structure
