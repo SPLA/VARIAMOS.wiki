@@ -1,7 +1,8 @@
 * All dependencies MUST be requested by the most generic type that is required by the client object. Ejm: List instead of ArrayList
 * All non-public properties and methods SHOULD be private.
 * There SHOULD be no circular dependencies between objects or modules
-
+* All features or bug fixes must be tested (unit-tests).
+* All public and protected methods must be documented. 
 ## Braces
 * Braces should be used with if, else, for, do and while statements, even when the body is empty or contains only a single statement.
 
