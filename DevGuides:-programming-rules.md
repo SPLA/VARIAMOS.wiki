@@ -49,5 +49,5 @@ Comments should describe the method's purpose. Comment all arguments, the return
 	 */
          public static String multiLine(String str, int lineLenght) { }
 
-
+## At the minimum, every public class, and every public or protected member should be documented.
     
