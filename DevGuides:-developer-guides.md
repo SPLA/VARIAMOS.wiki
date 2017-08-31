@@ -1,9 +1,8 @@
 # Index
-* [Coding general rules](#generalRules) 
 * [Naming and conventions](#naming) 
-* [Source File Structure](#srcStructure)  
+* [Source File Structure](#srcStructure)
+* [Coding general rules](#generalRules) 
 * [Documentation](#documentation)  
-* [FIle structure](#filestructure)  
 * [Commit guidelines](#commit)  
 
 ***
@@ -109,22 +108,6 @@ Comments should describe the method's purpose. Comment all arguments, the return
 	 * @author Juan C. Muñoz Fernández <jcmunoz@gmail.com>
 	 */
          public static String multiLine(String str, int lineLenght) { }
-
-# Source file structure <a name='filestructure'></a>
-**Java source code order**  
-Each class should respect the following logical order. 
-1. Instance variables declaration
-2. Constructors
-3. Own methods: following some logical order such as importance, use, reference between methods
-4. Getters and Setters
-5. toString, equals and clone methods, if they apply
-
-**Variable declaration**  
-One variable per declaration
-Every variable declaration (field or local) declares only one variable: declarations such as ``` int a, b; ``` are not used.
-
-**Local variables**  
-Local variables should be declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration. Source code should not have unused local variables.
 
 # Commit message guidelines <a name='commit'></a>
 We follow Angular's message guidelines for formatting commit messages. Those rules are described here [Angular commit messages guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#rules)
