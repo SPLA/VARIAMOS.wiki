@@ -1,4 +1,14 @@
-# Required instalations
+#Index
+ - [Required instalation](#requiredInstalation)
+ - [System configuration](#sysconf)
+ - [Issues and Bugs](#issue)
+ - [Feature Requests](#feature)
+ - [Submission Guidelines](#submit)
+ - [Coding Rules](#rules)
+ - [Commit Message Guidelines](#commit)
+ - [Signing the CLA](#cla)
+
+# Required instalation <a name='requiredInstalation'></a>
 
 **Gradle Build Tool**  
 Current version 4.1    
