@@ -1,2 +1,2 @@
-Welcome to the VARIAMOS wiki!
+# Welcome to the VARIAMOS wiki!  
 VariaMos is a modeling tool that incorporates a language to represent and simulate dynamically families of systems, (self) adaptive systems, and other models such as feature models. 
