@@ -1,12 +1,8 @@
 # Index
  - [Required instalation](#requiredInstalation)
  - [System configuration](#sysconf)
- - [Issues and Bugs](#issue)
- - [Feature Requests](#feature)
- - [Submission Guidelines](#submit)
- - [Coding Rules](#rules)
- - [Commit Message Guidelines](#commit)
- - [Signing the CLA](#cla)
+ - [IDE configuration](#IDEconf)
+ - [Getting the sources](#getSources)
 
 # Required instalation <a name='requiredInstalation'></a>
 
@@ -43,7 +39,7 @@ _CLASSPATH_=.;C:\Program Files\swipl\lib\jpl.jar;C:\Program Files\swipl\lib\
 _Path_=C:\Program Files\swipl\lib\jpl.jar;C:\Program Files\swipl\bin;%Path%  
 Restart Windows
 
-# IDE Configuration
+# IDE Configuration <a name='IDEconf'>
 **JavaDoc comments**
 Configure eclipse to add automatically the author each time a new class is created.
 ![](https://drive.google.com/file/d/0B7ipRItbGF9VTzc3SEtMVm9ablk/view?usp=sharing)
@@ -60,7 +56,7 @@ Search for: Save actions and activate the following options:
 * Organize imports
 * Additional actions
 
-# *Getting the Sources*
+# *Getting the Sources* <a name='getSources'>
 Create an account on GitHub http://github.com
 Access the VariaMos fork: https://github.com/SPLA/VARIAMOS and create a fork on your own account  
 Copy the HTTPS clone URL from your new fork  
