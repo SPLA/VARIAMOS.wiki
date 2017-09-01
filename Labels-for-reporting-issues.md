@@ -2,11 +2,12 @@ The following labels are useful to describe the priority of issues as well the a
 
 ## Workflow (grey tags)
 The following labels are used to track issues through their lifecycle. Notice that only **one **of these progress labels should be on the issue at any time:  
-0. Backlog
-1. Planning
-2. Ready
-3. Working
-4. In review: a pull requests for review will be sent
+
+0. Backlog  
+1. Planning  
+2. Ready  
+3. Working  
+4. In review: a pull requests for review will be sent  
 
 ## Bugs resolution ( red tags )
 These labels help to track how a bug has been resolved (blue colors). Those labels were inspired on documentation from [DOT Net](https://github.com/dotnet/roslyn/wiki/Labels-used-for-issues. Notice that only **one **of these labels should be on the issue at the same time: 
