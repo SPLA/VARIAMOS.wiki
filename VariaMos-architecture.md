@@ -23,25 +23,28 @@ VariaMos has two main layers, the front-end with the Graphical User Interface (G
 
 ## Modules internal structure
 
+### Source folders
 Each module follows the basic structure proposed by Maven as follows:
 * `src/main/java`: production source code, which is compiled and assembled into a JAR file.  This source code need be compiled and built
 * `src/main/resources: `place to put images, sounds, templates, language bundles, textual, binary files used by the source code and configuration files.
 * `src/test/java:` contains the unit test source code, which is compiled and executed using JUnit.
 * `src/test/resources: `resources files for test. Use this in cases such as the Input (or output) data is large and complex, the input (or output) data is not easily mockable, such as a File or InputStream or when is preferably externalize the configuration files.
 
-This structure respects the design paradigm Convention over configuration to decrease the number of decisions that a developer using the framework is required to make without necessarily losing flexibility.  Based on this structure we use **Gradle **as the tool for managing our task of packaging and dependencies management in an easy way.    
+This structure respects the design paradigm Convention over configuration to decrease the number of decisions that a developer using the framework is required to make without necessarily losing flexibility.  
+
+Based on this structure we use **Gradle** for managing our task of building,testing, publishing and dependencies handling in an easy way.    
 
 Notice that **you should respect **the same structure of package in your** test source folders**
 
-## Modules package name  structure
-A package is a grouping of related types providing access protection and name space management. Packages are used to make types easier to find and use, to avoid naming conflicts, and to control access [1].
+### Package name  structure
+A package is a grouping of related types providing access protection and name space management. Packages are used to make types easier to find and use, to avoid naming conflicts, and to control access [1]. **Package names are written in all lower case to avoid conflict with the names of classes or interfaces.**  
 
-**Package names are written in all lower case to avoid conflict with the names of classes or interfaces.** By following the recomended naming conventions, we use the reversed internet domain for naming all our packages and projects. For example, for the module common, the full name is ```com.variamos.common```
+VariaMos follows the recomended naming conventions for naming packages inside the source folder of each module. Hence, the project follows an order to organize related elements and provides a basic structure in a way that other programmers can easily join the team and know where to find each functionality. 
 
-In order to organize related elements and provide a basic structure in a way that other programmers can join the team know where to find each functionality, each module **MUST** respect the following package structure: 
+The basic structure respected by naming packages in all modules is:    
 
-
-```revdomain.moduleName.layer.[layerImpl].feature.subfeatureN.subfeatureN+1...```
+```revdomain.moduleName.layer.[layerImpl].feature.subfeatureN.subfeatureN+1...```   
+ 
 Where:
 * revdomain: `com.variamos`
 * moduleName: e.g.common, HLCL, reasoning, dynsup, core  
