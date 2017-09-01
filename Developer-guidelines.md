@@ -140,15 +140,15 @@ The following example is adapted from: [Commit template](https://github.com/Code
 # Place to reference GitHub issues that this commit **Closes**. [closing reference to an issue](https://help.github.com/articles/closing-issues-via-commit-messages/) if any.
 #
 # ** TYPES **
-# build: Changes that affect the build system or external dependencies (example scopes: gradle)
-# ci: Changes to our CI configuration files and scripts (example scopes: buildpaths, configuration files)
-# docs: Documentation only changes
-# feat: A new feature
-# fix: A bug fix
-# perf: A code change that improves performance
-# refactor: A code change that neither fixes a bug nor adds a feature. Put also the version number for this refactor
-# style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
-# test: Adding missing tests or correcting existing tests
+# BUILD: Changes that affect the build system or external dependencies (example scopes: gradle)
+# CI: Changes to our CI configuration files and scripts (example scopes: buildpaths, configuration files)
+# DOCS: Documentation only changes
+# NEWFUN: A new feature
+# FIX: A bug fix
+# PERF: A code change that improves performance
+# REFACTOR: A code change that neither fixes a bug nor adds a feature. Put also the version number for this refactor
+# STYLE: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
+# TEST: Adding missing tests or correcting existing tests
 #
 # ** SCOPE**
 # name of the module affected 
@@ -166,7 +166,7 @@ The following example is adapted from: [Commit template](https://github.com/Code
 # 
 # ** FOOTERS **
 # References #1, #4, and #2.
-# Fix #1. note this marks the item as accepted
+# FIX #1. note this marks the item as accepted
 # Closes #1 and #2. note this marks the item as accepted
 ```
 The **header** is mandatory and the **scope** of the header is optional.  
