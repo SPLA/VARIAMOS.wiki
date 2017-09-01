@@ -71,7 +71,7 @@ E.g. The Solver module has the following internal structure:
                com.variamos.solver.model.compiler
           src/test/java
                com.variamos.solver.core  //Unitary tests
-          build.gradle  // dependencies gradle field
+          build.gradle  
 ```
 ### References
 [1] https://docs.oracle.com/javase/tutorial/java/package/packages.html
