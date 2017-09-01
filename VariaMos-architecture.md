@@ -2,7 +2,7 @@
 VariaMos is an open-source Java-based tool developed using Java 1.7   
 Given that it’s often much easier to digest and understand a project that has  been split into smaller, inter-dependent modules. Variamos’ architecture is decomposed into different modules instead of having a monolithic application. The following figure shows its high-level architecture. 
 
-## Variamos Modules and uses architectural view
+## Variamos modules view
 ![VariaMos Modules and uses view](https://github.com/lufe089/VARIAMOS/blob/RefVersion1.1.0.1/docs/diagrams/VariaMos%20modulesArchitecture.png)
 
 #### Modules description
