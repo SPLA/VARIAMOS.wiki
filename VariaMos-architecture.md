@@ -6,11 +6,11 @@ Given that it’s often much easier to digest and understand a project that has 
 ![VariaMos Modules and uses view](https://github.com/lufe089/VARIAMOS/blob/RefVersion1.1.0.1/docs/diagrams/VariaMos%20modulesArchitecture.png)
 
 #### Modules description
-VariaMos has two main layers, the front-end with the Graphical User Interface (GUI), represented in yellow, and the back-end, represented in green, which is where all required functionalities are implemented. Inside the back-end layer there are two types of modules: supporting modules and functional modules.   
-* **Supporting modules** (i.e., common and IO) provide basic operations used by different VariaMos' modules. To avoid circular dependencies, these modules **should not depend** on any functional or GUI modules. 
-  * Common: provides exceptions handling and utilities shared for all the modules. For easy maintenance notice that this modules does not use any module for VariaMos, but is used for all the modules. 
+VariaMos has two main layers, the front-end with the Graphical User Interface (GUI), represented in yellow, and the back-end, represented in green, which is where all required functionalities are implemented. Inside the back-end layer there are two types of modules: supporting modules and functional modules. Each module has a very specific purpose that gathers an important high-level aspect of the supported functionality.  Here we describe each module: 
+* **Supporting modules** provide basic operations used by different VariaMos' modules. To avoid circular dependencies, these modules **should not depend** on any functional or GUI modules. 
+  * Common: provides exceptions handling and utilities shared for all the modules. For easy maintenance notice that this module does not use any module for VariaMos, but it is used by the other modules. 
   * I/O: provides functionalities related to VariaMos interoperability such as export XLS files, read and save JSON files, save/load models to/from XML files. We plan to extent this functionality for reading and saving variability models in different formats such as SPLOT or FAMA files.
-* **Functional modules** (i.e., Dynamic modelling modules and analysis modules) implement main functionalities.
+* **Functional modules** implement main functionalities. If you need to extend or add new functionalities, probably you will need to add this type of modules.
     * Analysis modules:
         * HLCL: implements a high-level constraint language, by means of Java objects, used to express models in an agnostic level.
         * Solver: implements operations for reasoning with each particular constraint language according with the solver at hand. Currently, VariaMos supports SWI Prolog as solver, but we plan incorporate other solvers in the near future.  This module also has rules to convert high-level constraints, expressed by using the HLCL module, into constraints expressed in SWI Prolog.
@@ -18,6 +18,8 @@ VariaMos has two main layers, the front-end with the Graphical User Interface (G
     * Dynamic modelling modules:
       * Dynsup: this module  provide extensibility hooks for defining new variability meta-models and also supports 
        simulation operations, and adaptations according to external contexts and modeling using different views.
+
+### **Extensions hint:** If you extend or modify our current architecture be sure you **avoid** any cyclic dependency between modules.
 
 ## Modules internal structure
 
@@ -27,21 +29,36 @@ Each module follows the basic structure proposed by Maven as follows:
 * `src/test/java:` contains the unit test source code, which is compiled and executed using JUnit.
 * `src/test/resources: `resources files for test. Use this in cases such as the Input (or output) data is large and complex, the input (or output) data is not easily mockable, such as a File or InputStream or when is preferably externalize the configuration files.
 
-This structure respect the design paradigm Convention over configuration (also known as coding by convention) which is a software design paradigm used by software frameworks that attempt to decrease the number of decisions that a developer using the framework is required to make without necessarily losing flexibility.  Based on this structure we are available of using Gradle as the tool for managing our task of packaging and dependencies management in an easy way.    
+This structure respects the design paradigm Convention over configuration to decrease the number of decisions that a developer using the framework is required to make without necessarily losing flexibility.  Based on this structure we use **Gradle **as the tool for managing our task of packaging and dependencies management in an easy way.    
 
 Notice that **you should respect **the same structure of package in your** test source folders**
 
-## Modules package name convention
-Inside the src/main/java package each module respect the following package structure: 
-`      com.variamos.@packagefunctionality.model: `
-     `(optional) com.variamos.@packagefunctionality.model.@subfunctionality`
+## Modules package name  structure
+A package is a grouping of related types providing access protection and name space management. Packages are used to make types easier to find and use, to avoid naming conflicts, and to control access [1].
 
-      `com.variamos.@packagefunctionality.core: `
-     `(optional) com.variamos.@packagefunctionality.core.@subfunctionality`
+**Package names are written in all lower case to avoid conflict with the names of classes or interfaces.** By following the recomended naming conventions, we use the reversed internet domain for naming all our packages and projects. For example, for the module common, the full name is ```com.variamos.common```
 
-     `(optional) com.variamos.@packagefunctionality.api:  `
-      `use this package only if your module will have a main classes that launch  your module excecution.`
+In order to organize related elements and provide a basic structure in a way that other programmers can join the team know where to find each functionality, each module **MUST** respect the following package structure: 
 
-Inside the Test package
-	Same structure as the SRC but adding test at the end
-	Ejm: `com.variamos.solver.core.test`
+
+```revdomain.moduleName.layer.[layerImpl].feature.subfeatureN.subfeatureN+1...```
+Where:
+* revdomain: `com.variamos`
+* moduleName: e.g.common, HLCL, reasoning, dynsup, core  
+* layer:
+  * model: classes that hold the data
+  * core: classes that support the main business logic of the module
+  * persistence: data Access Objects and database items
+  * main: put the main class (if apply) that is the entry point for exploring this module
+  * util: any support utility used by more than one feature inside the module, but not reusable enough to be placed in the common module. 
+  * services: rest or other remote API provided by the module
+* feature (if apply): funtional subdivisions inside the module. e.g in the reasoning module we have defects, diagnosis, transformation
+* subfeatureN, subfeatureN+1 (if apply): subdivisions inside the feauture to order the source code.
+
+#### Examples
+` com.variamos.reasoning.core`
+ `com.variamos.reasoning.model.diagnosis`
+ `com.variamos.reasoning.model.util`
+
+### References
+[1] https://docs.oracle.com/javase/tutorial/java/package/packages.html
