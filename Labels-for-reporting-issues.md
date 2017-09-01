@@ -1,7 +1,7 @@
 The following labels are useful to describe the priority of issues as well the area in which the issues apply. Please use those each time you report a new issue.
 
 ## Workflow (grey tags)
-The following labels are used to track issues through their lifecycle. Notice that only **one **of these progress labels should be on the issue at any time:
+The following labels are used to track issues through their lifecycle. Notice that only **one **of these progress labels should be on the issue at any time:  
 0. Backlog
 1. Planning
 2. Ready
