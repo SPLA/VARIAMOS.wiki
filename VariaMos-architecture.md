@@ -71,6 +71,7 @@ E.g. The Solver module has the following internal structure:
                com.variamos.solver.model.compiler
           src/test/java
                com.variamos.solver.core  //Unitary tests
+               com.variamos.solver.core.compiler
           build.gradle  
 ```
 ### References
