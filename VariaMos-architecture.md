@@ -34,14 +34,12 @@ This structure respects the design paradigm Convention over configuration to dec
 
 Based on this structure we use **Gradle** for managing our task of building,testing, publishing and dependencies handling in an easy way.    
 
-Notice that **you should respect **the same structure of package in your** test source folders**
-
 ### Package name  structure
 A package is a grouping of related types providing access protection and name space management. Packages are used to make types easier to find and use, to avoid naming conflicts, and to control access [1]. **Package names are written in all lower case to avoid conflict with the names of classes or interfaces.**  
 
 VariaMos follows the recomended naming conventions for naming packages inside the source folder of each module. Hence, the project follows an order to organize related elements and provides a basic structure in a way that other programmers can easily join the team and know where to find each functionality. 
 
-The basic structure respected by naming packages in all modules is:    
+The basic structure followd by our packages is:    
 
 ```revdomain.moduleName.layer.[layerImpl].feature.subfeatureN.subfeatureN+1...```   
  
@@ -59,9 +57,21 @@ Where:
 * subfeatureN, subfeatureN+1 (if apply): subdivisions inside the feauture to order the source code.
 
 #### Examples
-` com.variamos.reasoning.core`
- `com.variamos.reasoning.model.diagnosis`
- `com.variamos.reasoning.model.util`
+` com.variamos.reasoning.core`  
+ `com.variamos.reasoning.model.diagnosis`  
+ `com.variamos.reasoning.model.util`  
 
+Inside each source folder (src/main/java) and (src/test/java) the same package structure should be respected. 
+E.g. The Solver module has the following internal structure: 
+```    com.variamos.solver
+          src/main/java
+               com.variamos.solver.core
+               com.variamos.solver.core.compiler
+               com.variamos.solver.model
+               com.variamos.solver.model.compiler
+          src/test/java
+               com.variamos.solver.core  //Unitary tests
+          build.gradle  // dependencies gradle field
+```
 ### References
 [1] https://docs.oracle.com/javase/tutorial/java/package/packages.html
