@@ -1,4 +1,3 @@
-# Labels
 The following labels are useful to describe the priority of issues as well the area in which the issues apply. Please use those each time you report a new issue.
 
 ## Workflow (grey tags)
