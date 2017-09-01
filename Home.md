@@ -9,5 +9,5 @@ ToComplete: Raul Mazo
 See the [Wiki](https://github.com/SPLA/VARIAMOS/wiki/) for documentation useful for developpers and contributors
 
 ## Comunication
-- [GitHub Issues](https://github.com/SPLA/VARIAMOS/issues)
+- [GitHub Issues](https://github.com/SPLA/VARIAMOS/issues) please check our instructions for reporting issues [https://github.com/SPLA/VARIAMOS/wiki/Labels-for-reporting-issues]
 - [VariaMos website](http://variamos.com)
