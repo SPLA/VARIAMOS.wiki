@@ -2,9 +2,10 @@
 * [Naming and conventions](#naming) 
 * [Source file structure](#srcStructure)
 * [Coding general rules](#generalRules) 
+* [Exceptions handling](#exceptionHandling) 
 * [Documentation](#documentation)  
-* [Commit guidelines](#commitGuidelines)  
-* [Commit messages guidelines](#commitMessage)  
+** [Commit guidelines](#commitGuidelines)  
+** [Commit messages guidelines](#commitMessage)  
 
 ***
 # Naming and conventions <a name='naming'></a>
@@ -82,6 +83,11 @@ Local variables should be declared close to the point they are first used (withi
 		   parts.add(assign);
 	    }
       }
+
+# Exception handling<a name='exceptionHandling'></a>
+
+Please follow the guidelines proposed in this article to handle exceptions in Java 
+[9 Best Practices to Handle Exceptions in Java](https://stackify.com/best-practices-exceptions-java/)
 
 # Documentation <a name='documentation'></a>
 _Hint:_ Use the shortcut Alt + shift+ j to generate a comment in the javadoc format of the method or class.
