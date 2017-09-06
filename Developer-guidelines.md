@@ -87,6 +87,7 @@ Local variables should be declared close to the point they are first used (withi
 # Exception handling<a name='exceptionHandling'></a>
 
 Follow these nine best practices proposed by THORBEN JANSSEN to handle exceptions in java : [9 Best Practices to Handle Exceptions in Java](https://stackify.com/best-practices-exceptions-java/)
+Please, provide meaningful messages when throws exceptions in order to give enough details to final users or technical staff.  
 
 # Documentation <a name='documentation'></a>
 _Hint:_ Use the shortcut Alt + shift+ j to generate a comment in the javadoc format of the method or class.
