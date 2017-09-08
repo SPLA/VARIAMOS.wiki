@@ -11,7 +11,7 @@ From the point of view of analysis and verification, most of the tools found in 
 Currently VariaMos focus mainly on domain engineering activities and therefore it primarily provides functionalities related to modeling, reasoning, and simulation on variability models written in any notation. 
 
 ## Full Documentation
-See the [Wiki](https://github.com/SPLA/VARIAMOS/wiki/) for documentation useful for developpers and contributors
+See the [Wiki](https://github.com/SPLA/VARIAMOS/wiki/). In this place you will find useful documentationfor developpers and contributors
 
 ## Comunication
 - [GitHub Issues](https://github.com/SPLA/VARIAMOS/issues) please check our instructions for reporting issues [here](https://github.com/SPLA/VARIAMOS/wiki/Labels-for-reporting-issues)
