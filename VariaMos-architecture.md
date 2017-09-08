@@ -44,17 +44,17 @@ The basic structure followd by our packages is:
 ```revdomain.moduleName.layer.[layerImpl].feature.subfeatureN.subfeatureN+1...```   
  
 Where:
-* revdomain: `com.variamos`
-* moduleName: e.g.common, HLCL, reasoning, dynsup, core  
-* layer:
-  * model: classes that hold the data
-  * core: classes that support the main business logic of the module
-  * persistence: data Access Objects and database items
-  * main: put the main class (if apply) that is the entry point for exploring this module
-  * util: any support utility used by more than one feature inside the module, but not reusable enough to be placed in the common module. 
-  * services: rest or other remote API provided by the module
-* feature (if apply): funtional subdivisions inside the module. e.g in the reasoning module we have defects, diagnosis, transformation
-* subfeatureN, subfeatureN+1 (if apply): subdivisions inside the feauture to order the source code.
+* **revdomain**: `com.variamos`
+* **moduleName**: e.g.common, HLCL, reasoning, dynsup, core  
+* **layer**:
+  * `model`: classes that hold the data
+  * `core`: classes that support the main business logic of the module
+  * `persistence`: data Access Objects and database items
+  * `main`: put the main class (if apply) that is the entry point for exploring this module
+  * `util`: any support utility used by more than one feature inside the module, but not reusable enough to be placed in the common module. 
+  * `services`: rest or other remote API provided by the module
+* **feature** (if apply): funtional subdivisions inside the module. e.g in the reasoning module we have defects, diagnosis, transformation
+* **subfeatureN**, subfeatureN+1 (if apply): subdivisions inside the feauture to order the source code.
 
 #### Examples
 ` com.variamos.reasoning.core`  
