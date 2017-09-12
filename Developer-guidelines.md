@@ -5,7 +5,8 @@
 * [Exceptions handling](#exceptionHandling) 
 * [Documentation](#documentation)  
 ** [Commit guidelines](#commitGuidelines)  
-** [Commit messages guidelines](#commitMessage)  
+** [Commit messages guidelines](#commitMessage) 
+* [SWING guides and tutorial](#swing)   
 
 ***
 # Naming and conventions <a name='naming'></a>
@@ -183,3 +184,7 @@ to read on GitHub as well as in various git tools.
 If the commit reverts a previous commit, it should begin with `revert: `, followed by the header of the reverted commit. In the body it should say: `This reverts commit <hash>.`, where the hash is the SHA of the commit being reverted.
 
 **Breaking Changes** should start with the word `BREAKING CHANGE:` with a space or two newlines. The rest of the commit message is then used for this.
+
+
+# SWING guides for graphical user interfaces<a name='swing'></a>
+The following [article](https://www3.ntu.edu.sg/home/ehchua/programming/java/j4a_gui.html) presents a complete tutorial that covers the main concepts of creating User Interfaces with SWING
