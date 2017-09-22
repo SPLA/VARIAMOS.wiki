@@ -6,4 +6,4 @@ Pease read the section **Forking workflow** from the article [team work](https:/
 
 
 ## **Git branching model**
-Read the following article about[Branching model](http://nvie.com/posts/a-successful-git-branching-model/). Basically, we used the same scheme, but unlike the article we call the shared repository "upstream" instead of "origin". 
+Read the following article about [Branching model](http://nvie.com/posts/a-successful-git-branching-model/). Basically, we used the same scheme, but unlike the article we call the shared repository "upstream" instead of "origin". 
