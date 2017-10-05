@@ -42,8 +42,8 @@ Ph.D Student
 Universidad Nacional de Colombia  - Medellín - Colombia 
 
 ## **Past contributors**  
-Sebastian Monsalve
-Diego Quiroz
-Jose López Vélez
-David López
+Sebastian Monsalve  
+Diego Quiroz  
+Jose López Vélez  
+David López  
 
