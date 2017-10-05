@@ -27,6 +27,13 @@ Centre de Recherche en Informatique (CRI)
 Université Panthéon - Sorbonne, Paris 1   
 Auxiliar Professor - Universidad Icesi - Cali-Colombia
 
+Juan Manuel Reyes --jmreyes@icesi.edu.co
+Auxiliar Professor - Universidad Icesi - Cali-Colombia
+
+Daniel Correa  
+Ph.D Student  
+Universidad Nacional de Colombia  - Medellín - Colombia 
+
 Sabrine Edded  
 Ph.D Student   
 Centre de Recherche en Informatique (CRI)  
@@ -36,10 +43,6 @@ Houssem Chemingui
 Ph.D Student  
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1
- 
-Daniel Correa  
-Ph.D Student  
-Universidad Nacional de Colombia  - Medellín - Colombia 
 
 ## **Past contributors**  
 Sebastian Monsalve  
