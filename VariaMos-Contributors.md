@@ -27,8 +27,8 @@ Centre de Recherche en Informatique (CRI)
 Université Panthéon - Sorbonne, Paris 1   
 Auxiliar Professor - Universidad Icesi - Cali-Colombia
 
-Juan Manuel Reyes --jmreyes@icesi.edu.co
-Auxiliar Professor - Universidad Icesi - Cali-Colombia
+Juan Manuel Reyes --jmreyes@icesi.edu.co  
+Auxiliar Professor - Universidad Icesi - Cali-Colombia  
 
 Daniel Correa  
 Ph.D Student  
