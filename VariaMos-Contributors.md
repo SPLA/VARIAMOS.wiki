@@ -27,7 +27,7 @@ Centre de Recherche en Informatique (CRI)
 Université Panthéon - Sorbonne, Paris 1   
 Auxiliar Professor - Pontificia Universidad Javeriana - Cali-Colombia
 
-Angela Villota  -- apvillota@icesi.edu.co  angivig@gmail.com
+Angela Villota  -- angievig@gmail.com  
 Ph.D Student  
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1   
@@ -45,7 +45,7 @@ Ph.D Student
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1
 
-Houssem Chemingui  -houss.chemingui@gmail.com  Mohamed-Houssem.Chemingui@etu.univ-paris1.fr  
+Houssem Chemingui --houss.chemingui@gmail.com    
 Ph.D Student  
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1  
