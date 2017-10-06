@@ -16,8 +16,8 @@
 ### Examples
 * 1.0.0.1 alfa version patch 1 (also 1.0-a1)  
 * 1.0.1.20 beta with some bug fixes and menor improvements (also 1.0-b20)  
-* 1.0.2.0 release candidate (also 1.2-rc0)  
-* 1.0.3.0 commercial distribution (also 1.3-r)  
+* 1.0.2.0 release candidate (also 1.0-rc0)  
+* 1.0.3.0 commercial distribution (also 1.0-r)  
 * 1.0.3.5 commercial distribution with many bug fixes (also 1.0-r5)  
 
 
