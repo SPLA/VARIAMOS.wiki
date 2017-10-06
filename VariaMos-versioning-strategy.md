@@ -4,12 +4,12 @@
 ***
 
 
-* major: version when you make incompatible API changes
-* minor: version when you add functionality in a backwards-compatible manner
+* major: version when incompatible API changes are made
+* minor: version when functionality in a backwards-compatible manner are added
 * development stages:
-    ** 0 for alpha
-    ** 1 for beta
-    ** 2 for release candidate
+    ** 0 for alpha: early stage, only tested by developers. This version is inestable, might have bugs and missing features
+    ** 1 for beta: mature but not ready for release, might contain known and unknown bugs. Available for testing by community members
+    ** 2 for release candidate: beta version with potential to be a final product. The release candidate will be ready to be a relase when the developer team agrees that no new source code will be added to this release.
     ** 3 for final release
 * patch: version when you make backwards-compatible bug fixes.
 
