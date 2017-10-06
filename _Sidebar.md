@@ -12,5 +12,5 @@
 # Contributors - testers
 * [Labeling rules for reporting issues](https://github.com/SPLA/VARIAMOS/wiki/Labels-for-reporting-issues)
 
-#Getting started - GitHub fundamental info
+# Getting started - GitHub fundamental info
 * [Mastering issues in GitHub: Milestones, Labels, and Assignees](https://guides.github.com/features/issues/)
