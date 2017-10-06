@@ -1,6 +1,5 @@
-# Versioning general scheme
-
-                                        **`major.minor.development_stage.patch`**
+***                                 
+                                     `major.minor.development_stage.patch`
 
 ***
 
