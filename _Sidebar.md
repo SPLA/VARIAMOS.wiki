@@ -8,6 +8,7 @@
 * [Git getting started (mandatory reading)](https://github.com/SPLA/VARIAMOS/wiki/Git.-Mandatory-reading)
 * [Developer guidelines](https://github.com/SPLA/VARIAMOS/wiki/Developer-guidelines)
 * [VariaMos architecture texture and structure](https://github.com/SPLA/VARIAMOS/wiki/VariaMos-architecture)
+* [VariaMos versioning strategy](https://github.com/SPLA/VARIAMOS/wiki/VariaMos-versioning-strategy)
 
 # Contributors - testers
 * [Labeling rules for reporting issues](https://github.com/SPLA/VARIAMOS/wiki/Labels-for-reporting-issues)
