@@ -3,7 +3,7 @@
 
 
 # Developers
-* [Contributors: configuring the environment](https://github.com/SPLA/VARIAMOS/wiki)
+* [Contributors: configuring the environment](https://github.com/SPLA/VARIAMOS/wiki/Configuring-the-environment)
 * [Eclipse shortcuts keys (suggested reading)](https://github.com/SPLA/VARIAMOS/wiki/Eclipse-shortcuts-keys)
 * [Git getting started (mandatory reading)](https://github.com/SPLA/VARIAMOS/wiki/Git.-Mandatory-reading)
 * [Developer guidelines](https://github.com/SPLA/VARIAMOS/wiki/Developer-guidelines)
