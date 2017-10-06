@@ -1,6 +1,12 @@
-## **Project Managers**  
+## **Project Leader**
 Raúl Mazo -- raul.mazo@univ-paris1.fr  
 PhD - Associate Professor  
+Centre de Recherche en Informatique (CRI)  
+Université Panthéon - Sorbonne, Paris 1  
+
+## **Project Managers**  
+Camille Salinesi -- camille.salinesi@univ-paris1.fr  
+PhD - Professor  
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1  
 
@@ -21,7 +27,7 @@ Centre de Recherche en Informatique (CRI)
 Université Panthéon - Sorbonne, Paris 1   
 Auxiliar Professor - Pontificia Universidad Javeriana - Cali-Colombia
 
-Angela Villota  -- apvillota@icesi.edu.co  
+Angela Villota  -- apvillota@icesi.edu.co  angivig@gmail.com
 Ph.D Student  
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1   
@@ -39,10 +45,12 @@ Ph.D Student
 Centre de Recherche en Informatique (CRI)  
 Université Panthéon - Sorbonne, Paris 1
 
-Houssem Chemingui  
+Houssem Chemingui  -houss.chemingui@gmail.com  Mohamed-Houssem.Chemingui@etu.univ-paris1.fr  
 Ph.D Student  
 Centre de Recherche en Informatique (CRI)  
-Université Panthéon - Sorbonne, Paris 1
+Université Panthéon - Sorbonne, Paris 1  
+Université La manouba, Tunisia. The Riadi laboratory.
+
 
 ## **Past contributors**  
 Sebastian Monsalve  
