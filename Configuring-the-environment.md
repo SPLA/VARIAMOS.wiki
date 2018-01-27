@@ -13,13 +13,13 @@ Gradle is the build tool that **VariaMos** uses for doing compilation and integr
 "Gradle was designed for multi-project builds which can grow to be quite large, and supports incremental builds by intelligently determining which parts of the build tree are up-to-date, so that any task dependent upon those parts will not need to be re-executed" (Source: Gradle web site)  
 Download url: <https://gradle.org/install/>
 
-**SWIProlog 7.2.3**  
+**SWIProlog 7.6.3**  
 SWI-Prolog offers a comprehensive free Prolog environment.   
 Download url: 
-* (64 bits) http://www.swi-prolog.org/download/stable/bin/swipl-w64-723.exe
-* (32 bits) http://www.swi-prolog.org/download/stable/bin/swipl-w32-723.exe
+* (64 bits) http://www.swi-prolog.org/download/stable/bin/swipl-w64-763.exe
+* (32 bits) http://www.swi-prolog.org/download/stable/bin/swipl-w32-763.exe
 
-**Java JDK 1.7 or 1.8**  
+**Java JDK 1.8**  
 The JDK is a development environment for building applications, applets, and components using the Java programming language.
 **Note: Be careful,  your JAVA version must be the same that your SWIProlog version: 64 bits for SWI Prolog 64 bits, or 32 bits for SWI Prolog 32 bits**
 
@@ -81,3 +81,14 @@ Right click on the project, Team, Merge (Or Rebase)
 Resolve conflict with you local code if any (edit the conflicting files).  
 Change to Team Synchronizing view  
 Select for the elements Mark as Merged (after the conflicts are resolved).  
+
+##Eclipse SWI Prolog configuration on Windows and debug options:
+
+Look for com.variamos.gui.editor.Main on the project com.variamos.gui.
+Right click and open ''Run Configurations...'' within the ''Run As'' menu.
+Open ''Main'' under ''Java Application'' and select ''(x)= Arguments'' tab.
+On the ''Program arguments'' box include:
+'''noupdate debug''' (this is important to avoid the report of fake execution statistics. Also, to show all the errors and messages on Eclipse instead of the application console).
+On the ''VM arguments'' box include: 
+-Djava.library.path="C:\Program Files\swipl\bin;."
+After saving the configuration you should be able to run VariaMos correctly. The noupdate program argument blocks the search for new versions and execution counter (registered at variamos.com). The debug program argument allows to view the errors on the eclipse's console. The VM arguments allow the use of SWI Prolog functions.
