@@ -83,7 +83,7 @@ Resolve conflict with you local code if any (edit the conflicting files).
 Change to Team Synchronizing view  
 Select for the elements Mark as Merged (after the conflicts are resolved).  
 
-# SWI Prolog configuration for Windows and debug options <a name='prologconfiguration></a>
+# SWI Prolog configuration for Windows and debug options <a name='prologconfiguration'></a>
 Look for com.variamos.gui.editor.Main on the project com.variamos.gui.
 Right click and open ''Run Configurations...'' within the ''Run As'' menu.
 Open ''Main'' under ''Java Application'' and select ''(x)= Arguments'' tab.
