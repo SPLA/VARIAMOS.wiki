@@ -95,9 +95,9 @@ On the ''VM arguments'' box include:
 After saving the configuration you should be able to run VariaMos correctly. The noupdate program argument blocks the search for new versions and execution counter (registered at variamos.com). The debug program argument allows to view the errors on the eclipse's console. The VM arguments allow the use of SWI Prolog functions.
 
 # Importing the project to Eclipse IDE. <a name='importeclipse'></a>
-* Open Eclipse IDE
-* Click on "File", then "Import" 
-* Expand "Gradle" option, Select "Existing Gradle Project" 
-* Search for the directory where is VariaMos downloaded
-* Click next until finish
-* Verify VariaMos was recognized, and click "Finish" 
+* Open Eclipse IDE.
+* Click on "File", then "Import".
+* Expand "Gradle" option, Select "Existing Gradle Project".
+* Search for the directory where VariaMos is saved.
+* Click next until finish.
+* Verify VariaMos was recognized, and click "Finish".
