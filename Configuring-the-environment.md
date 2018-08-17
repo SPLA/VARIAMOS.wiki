@@ -96,7 +96,7 @@ After saving the configuration you should be able to run VariaMos correctly. The
 
 # Importing the project to Eclipse IDE. <a name='importeclipse'></a>
 * Open Eclipse IDE
-* Click on "File", "Import" 
+* Click on "File", then "Import" 
 * Expand "Gradle" option, Select "Existing Gradle Project" 
 * Search for the directory where is VariaMos downloaded
 * Click next until finish
