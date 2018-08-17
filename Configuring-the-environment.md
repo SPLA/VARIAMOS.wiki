@@ -5,6 +5,7 @@ This document describes how to set up your development environment to build, con
  - [IDE configuration](#IDEconf)
  - [Getting the sources](#getSources)
  - [SWI Prolog configuration for Windows and debug options](#prologconfiguration)
+ - [Importing the project to Eclipse IDE](#importeclipse)
 
 # Required instalation <a name='requiredInstalation'></a>
 
@@ -92,3 +93,11 @@ On the ''Program arguments'' box include:
 On the ''VM arguments'' box include: 
 -Djava.library.path="C:\Program Files\swipl\bin;."
 After saving the configuration you should be able to run VariaMos correctly. The noupdate program argument blocks the search for new versions and execution counter (registered at variamos.com). The debug program argument allows to view the errors on the eclipse's console. The VM arguments allow the use of SWI Prolog functions.
+
+# Importing the project to Eclipse IDE. <a name='importeclipse'></a>
+* Open Eclipse IDE
+* Click on "File", "Import" 
+* Expand "Gradle" option, Select "Existing Gradle Project" 
+* Search for the directory where is VariaMos downloaded
+* Click next until finish
+* Verify VariaMos was recognized, and click "Finish" 
