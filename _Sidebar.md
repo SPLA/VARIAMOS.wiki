@@ -9,6 +9,7 @@
 * [Developer guidelines](https://github.com/SPLA/VARIAMOS/wiki/Developer-guidelines)
 * [Architecture texture and structure](https://github.com/SPLA/VARIAMOS/wiki/VariaMos-architecture)
 * [Versioning strategy](https://github.com/SPLA/VARIAMOS/wiki/VariaMos-versioning-strategy)
+* [Migration - web version](https://github.com/SPLA/VARIAMOS/wiki/VariaMosweb-installation)
 
 # Contributors - testers
 * [Labeling rules for reporting issues](https://github.com/SPLA/VARIAMOS/wiki/Labels-for-reporting-issues)
